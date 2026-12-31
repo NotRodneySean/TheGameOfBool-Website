@@ -1,0 +1,15 @@
+{
+  "appId": "com.rodneysean.bool",
+  "appName": "The Game of Bool",
+  "webDir": "dist",
+  "plugins": {
+    "SystemBars": {
+      "insetsHandling": "css",
+      "style": "DARK"
+    }
+  },
+  "backgroundColor": "#0b1220",
+  "android": {
+    "backgroundColor": "#0b1220"
+  }
+}
