@@ -1,6 +1,6 @@
 import { defineConfig } from "vite";
 
 export default defineConfig({
-  base: "./",
+  base: "/TheGameOfBool-Website/",
   build: { outDir: "dist", emptyOutDir: true },
 });
